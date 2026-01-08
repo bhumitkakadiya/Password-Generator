@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, rgb(8, 0, 255), rgb(14, 169, 252));
+    height: 100vh;
+    width: 100vw;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 50vw;
+    height: 70vw;
+    background-color: rgba(9, 64, 94, 0.3);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+input{
+    width: 30vw;
+    height: 20px;
+    margin: 20px; 
+}
+
+button{
+    width: 70px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    opacity: 0.7;
+}
+
